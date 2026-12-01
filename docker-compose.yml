@@ -1,0 +1,7 @@
+name: mdbook-starter
+
+services:
+  mdbook-sample:
+    build: .
+    ports:
+      - "80:80"

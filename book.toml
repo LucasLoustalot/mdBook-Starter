@@ -1,0 +1,18 @@
+[book]
+title = "mdBook Starter"
+authors = ["LucasLoustalot"]
+language = "en"
+
+[preprocessor.callouts]
+[preprocessor.embedify]
+[preprocessor.katex]
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
+
+[output.html]
+git-repository-url = "https://github.com/LucasLoustalot/mdBook-Starter"
+additional-js = ["./mermaid/mermaid.min.js", "./mermaid/mermaid-init.js", "./mermaid/mermaid-zoom.js"]
+
+[output.linkcheck2]
+traverse-parent-directories = true
+warning-policy = "error"
