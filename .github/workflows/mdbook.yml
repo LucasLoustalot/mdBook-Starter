@@ -27,7 +27,7 @@ jobs:
       - name: Extract built book from container
         run: |
           CONTAINER_ID=$(docker create mdbook-starter)
-          docker cp "${CONTAINER_ID}:/usr/local/apache2/htdocs/mdbook/." ./site-artifact
+          docker cp "${CONTAINER_ID}:/usr/local/apache2/htdocs/." ./site-artifact
           docker rm "${CONTAINER_ID}"
 
       - name: Upload artifact
