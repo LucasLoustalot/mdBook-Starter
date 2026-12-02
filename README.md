@@ -37,5 +37,4 @@ docker run --rm -p 80:80 mdbook-starter
 
 ## Configuration Notes
 
-* **Subpath Hosting:** The `Dockerfile` copies compiled HTML from `/md/book/html/` into `/usr/local/apache2/htdocs/mdbook/`, serving the site under `/mdbook/`.
 * **Strict Link Checking:** `[output.linkcheck2]` is configured with `warning-policy = "error"` and `traverse-parent-directories = true`. Any broken link will fail the Docker build.
